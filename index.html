@@ -147,16 +147,17 @@
                     <select id="slide-select" aria-label="スライド目次" class="bg-slate-100 border-2 border-slate-300 text-sm md:text-base font-bold rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer shadow-sm max-w-[200px] sm:max-w-none">
                         <option value="0">1. タイトル ＆ 今日の流れ</option>
                         <option value="1">2. 【学習目標】今日のめあて</option>
-                        <option value="2">3. 【体験変換】抵抗器とカラーコード</option>
-                        <option value="3">4. 【電子部品】トランジスタ・コンデンサ・IC</option>
-                        <option value="4">5. 【電子部品】ダイオードの仕組み</option>
-                        <option value="5">6. 【電子部品】LEDの発光仕組みと特徴</option>
-                        <option value="6">7. 【極性】＋と－の向きを見分けよう</option>
-                        <option value="7">8. 【体験実験】LED点灯＆保護抵抗ラボ</option>
-                        <option value="8">9. 【機械部品】ねじ・ドライバーの仕組み</option>
-                        <option value="9">10. 【製作準備】実物基板の部品差し込み</option>
-                        <option value="10">11. 【理解度チェック】確認4択クイズ</option>
-                        <option value="11">12. 【まとめ】今日の要点 ＆ 基板チェック</option>
+                        <option value="2">3. 【電子部品①】抵抗器の役割と必要性（シミュレーター）</option>
+                        <option value="3">4. 【体験変換】抵抗器とカラーコード</option>
+                        <option value="4">5. 【電子部品②】トランジスタ・コンデンサ・IC</option>
+                        <option value="5">6. 【電子部品③】ダイオードの仕組み</option>
+                        <option value="6">7. 【電子部品④】LEDの発光仕組みと特徴</option>
+                        <option value="7">8. 【極性】＋と－の向きを見分けよう</option>
+                        <option value="8">9. 【体験実験】LED点灯＆保護抵抗ラボ</option>
+                        <option value="9">10. 【機械部品】ねじ・ドライバーの仕組み</option>
+                        <option value="10">11. 【製作準備】実物基板の部品差し込み</option>
+                        <option value="11">12. 【理解度チェック】確認4択クイズ</option>
+                        <option value="12">13. 【まとめ】今日の要点 ＆ 基板チェック</option>
                     </select>
                 </div>
 
@@ -168,14 +169,14 @@
         </div>
     </header>
 
-    <!-- ==================== メインコンテンツ領域 (全12スライド) ==================== -->
+    <!-- ==================== メインコンテンツ領域 (全13スライド) ==================== -->
     <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-5 flex flex-col justify-center">
 
         <!-- ===== Slide 1: タイトル & 動くあんしんライト ===== -->
         <section id="slide-0" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-6">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 01 / 12</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 01 / 13</span>
                     <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">オリエンテーション</span>
                 </div>
 
@@ -216,7 +217,7 @@
                 <!-- 今日の学習ロードマップ -->
                 <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-3">
                     <h3 class="font-bold text-slate-800 text-base flex items-center gap-2">
-                        <i class="fa-solid fa-map-location-dot text-blue-600"></i> 今日の学習ステップ（全12スライド）
+                        <i class="fa-solid fa-map-location-dot text-blue-600"></i> 今日の学習ステップ（全13スライド）
                     </h3>
                     <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-3 text-sm font-bold text-slate-700">
                         <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex items-center gap-3">
@@ -252,7 +253,7 @@
         <section id="slide-1" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-6">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 02 / 12</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 02 / 13</span>
                     <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">学習目標</span>
                 </div>
                 <h2 class="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-3">
@@ -302,12 +303,123 @@
             </div>
         </section>
 
-        <!-- ===== Slide 3: 【体験変換シミュレーター】抵抗器とカラーコード ===== -->
+        <!-- ===== Slide 3: 【電子部品①】抵抗器の役割・必要性シミュレーター ===== -->
         <section id="slide-2" class="slide-container hidden">
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-5">
+                <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 03 / 13</span>
+                    <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">電子部品 ①・基本の仕組み</span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <h2 class="text-xl md:text-3xl font-black text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-shield-halved text-blue-600"></i> そもそも<ruby>抵抗器<rt>ていこうき</rt></ruby>とは？なぜ必要なの？
+                    </h2>
+                    <span class="text-xs font-bold bg-blue-100 text-blue-900 px-3 py-1 rounded-full border border-blue-300">
+                        電気の「交通整理」をする部品
+                    </span>
+                </div>
+
+                <!-- 3つのポイント解説カード -->
+                <div class="grid md:grid-cols-3 gap-3.5 text-sm">
+                    <div class="bg-blue-50/70 border-2 border-blue-200 rounded-xl p-4 space-y-1.5">
+                        <span class="bg-blue-600 text-white text-xs font-black px-2.5 py-0.5 rounded-full">① 抵抗器とは？</span>
+                        <h3 class="font-black text-slate-900 text-base">電気の流れにくさをつくる部品</h3>
+                        <p class="text-xs md:text-sm text-slate-700 leading-relaxed">
+                            川幅をせまくして水の勢いを弱めるように、<strong><ruby>電流<rt>でんりゅう</rt></ruby>の量をちょうどよく制限する</strong>部品です。
+                        </p>
+                    </div>
+                    <div class="bg-emerald-50/70 border-2 border-emerald-200 rounded-xl p-4 space-y-1.5">
+                        <span class="bg-emerald-600 text-white text-xs font-black px-2.5 py-0.5 rounded-full">② なぜ必要？</span>
+                        <h3 class="font-black text-slate-900 text-base">精密な部品を守る「ブレーキ」</h3>
+                        <p class="text-xs md:text-sm text-slate-700 leading-relaxed">
+                            LEDやICは<strong>流せる電気の限界（許容電流）</strong>が決まっています。適切な電流に調整して部品を守ります。
+                        </p>
+                    </div>
+                    <div class="bg-rose-50/70 border-2 border-rose-200 rounded-xl p-4 space-y-1.5">
+                        <span class="bg-rose-600 text-white text-xs font-black px-2.5 py-0.5 rounded-full">③ ないとどうなる？</span>
+                        <h3 class="font-black text-slate-900 text-base">大電流が流れすぎて故障・発熱！</h3>
+                        <p class="text-xs md:text-sm text-slate-700 leading-relaxed">
+                            ブレーキなしで電気が一気に流れ込み、LEDやICが<strong>一瞬で焼き切れて壊れたり、異常発熱</strong>したりします。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- インタラクティブ比較シミュレーター：抵抗器あり vs なし -->
+                <div class="bg-slate-900 rounded-2xl p-4 md:p-5 border-2 border-slate-700 space-y-3 text-white shadow-inner">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="bg-amber-400 text-slate-950 text-xs font-black px-2.5 py-1 rounded-lg">⚡ 実験シミュレーター</span>
+                            <span class="font-black text-sm md:text-base">抵抗器の「あり／なし」を切り替えて比べてみよう！</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button type="button" id="btn-res-with" onclick="setResistorPresence(true)" class="px-4 py-2 rounded-xl font-black text-xs md:text-sm bg-emerald-500 text-slate-950 border-2 border-white shadow transition">
+                                🛡️ 抵抗器あり（安全）
+                            </button>
+                            <button type="button" id="btn-res-without" onclick="setResistorPresence(false)" class="px-4 py-2 rounded-xl font-black text-xs md:text-sm bg-slate-700 hover:bg-rose-600 text-white border-2 border-transparent transition">
+                                💥 抵抗器なし（直結）
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="res-intro-banner" class="bg-emerald-500/20 border border-emerald-400 text-emerald-200 text-xs md:text-sm font-bold px-3.5 py-2 rounded-xl text-center">
+                        ✅ 抵抗器が電流のブレーキ役になり、LEDがちょうどよい明るさで安全に光っています！
+                    </div>
+
+                    <!-- 回路＋水流イメージ図SVG -->
+                    <svg viewBox="0 0 640 165" class="w-full h-36 md:h-40 bg-slate-950 rounded-xl border border-slate-800">
+                        <!-- 回路ベース線 -->
+                        <rect x="70" y="34" width="500" height="98" rx="14" fill="none" stroke="#475569" stroke-width="5"/>
+                        <!-- 電流アニメーション線 -->
+                        <rect id="res-intro-flow" x="70" y="34" width="500" height="98" rx="14" fill="none" stroke="#38bdf8" stroke-width="5" class="animate-flow"/>
+
+                        <!-- 左：電池(4.5V) -->
+                        <rect x="42" y="54" width="56" height="58" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+                        <text x="70" y="74" text-anchor="middle" fill="#f87171" font-size="13" font-weight="900">＋</text>
+                        <text x="70" y="89" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="bold">電源</text>
+                        <text x="70" y="105" text-anchor="middle" fill="#60a5fa" font-size="13" font-weight="900">－</text>
+
+                        <!-- 上辺中央：抵抗器あり状態 -->
+                        <g id="res-intro-part-on">
+                            <rect x="235" y="16" width="150" height="36" rx="12" fill="#e7d5b8" stroke="#92400e" stroke-width="2.5"/>
+                            <rect x="262" y="17" width="12" height="34" fill="#78350f"/>
+                            <rect x="288" y="17" width="12" height="34" fill="#16a34a"/>
+                            <rect x="314" y="17" width="12" height="34" fill="#dc2626"/>
+                            <rect x="352" y="17" width="12" height="34" fill="#eab308"/>
+                            <text x="310" y="72" text-anchor="middle" fill="#fde047" font-size="12" font-weight="900">🛡️ 抵抗器（電流を適正に制限中）</text>
+                        </g>
+
+                        <!-- 上辺中央：抵抗器なし状態（直結ワイヤー） -->
+                        <g id="res-intro-part-off" class="hidden">
+                            <line x1="220" y1="34" x2="400" y2="34" stroke="#ef4444" stroke-width="8"/>
+                            <text x="310" y="22" text-anchor="middle" fill="#fca5a5" font-size="12" font-weight="900">⚠️ 抵抗器なし！電気が全力で素通り！</text>
+                            <text x="310" y="72" text-anchor="middle" fill="#f87171" font-size="12" font-weight="900">🌊 大電流が一気に押し寄せる！</text>
+                        </g>
+
+                        <!-- 右：LED -->
+                        <circle id="res-intro-halo" cx="570" cy="83" r="34" fill="#fef08a" opacity="0.8"/>
+                        <circle id="res-intro-bulb" cx="570" cy="83" r="17" fill="#facc15" stroke="#ffffff" stroke-width="2.5"/>
+                        <!-- 破損マーク（抵抗なし時） -->
+                        <g id="res-intro-broken" class="hidden">
+                            <polygon points="570,42 578,62 598,58 584,74 600,90 580,92 584,112 570,98 556,112 560,92 540,90 556,74 542,58 562,62" fill="#ef4444" opacity="0.9"/>
+                            <text x="570" y="88" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="900">💥破損</text>
+                        </g>
+                        <text id="res-intro-led-lbl" x="515" y="87" text-anchor="end" fill="#fde047" font-size="13" font-weight="900">LED（正常点灯）</text>
+
+                        <!-- 下辺：電流メーター表示 -->
+                        <rect x="200" y="114" width="240" height="36" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="2" id="res-intro-meter-box"/>
+                        <text id="res-intro-meter-text" x="320" y="137" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="900">流れる電流：約 2 mA（安全・適正）</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Slide 3: 【体験変換シミュレーター】抵抗器とカラーコード ===== -->
+        <section id="slide-3" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-4">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 03 / 12</span>
-                    <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">電子部品 ①・体験シミュレーター</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 04 / 13</span>
+                    <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">電子部品 ①・カラーコード体験</span>
                 </div>
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                     <h2 class="text-xl md:text-3xl font-black text-slate-900 flex items-center gap-2">
@@ -397,11 +509,11 @@
         </section>
 
         <!-- ===== Slide 4: 【電子部品②】トランジスタ・コンデンサ・集積回路(IC) ===== -->
-        <section id="slide-3" class="slide-container hidden">
+        <section id="slide-4" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-5">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 04 / 12</span>
-                    <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">電子部品 ②</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 05 / 13</span>
+                    <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">電子部品 ④</span>
                 </div>
                 <h2 class="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-2">
                     <i class="fa-solid fa-microchip text-blue-600"></i> 電気を操る3つの重要パーツ
@@ -501,11 +613,11 @@
         </section>
 
         <!-- ===== Slide 5: 【電子部品③】ダイオードの仕組み ===== -->
-        <section id="slide-4" class="slide-container hidden">
+        <section id="slide-5" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-6">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 05 / 12</span>
-                    <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">電子部品 ③</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 06 / 13</span>
+                    <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">電子部品 ④</span>
                 </div>
                 <h2 class="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-2">
                     <i class="fa-solid fa-arrow-right-to-bracket text-blue-600"></i> ★ ダイオードとは？（電流の一方通行）
@@ -564,11 +676,11 @@
         </section>
 
         <!-- ===== Slide 6: 【電子部品④】LED（発光ダイオード）の仕組みと特徴 ===== -->
-        <section id="slide-5" class="slide-container hidden">
+        <section id="slide-6" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-5">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 06 / 12</span>
-                    <span class="bg-amber-50 text-amber-800 border border-amber-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">電子部品 ④・LED</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 07 / 13</span>
+                    <span class="bg-amber-50 text-amber-800 border border-amber-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">電子部品 ⑤・LED</span>
                 </div>
                 <h2 class="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-2">
                     <i class="fa-solid fa-lightbulb text-amber-500"></i> ★ LED（<ruby>発光<rt>はっこう</rt></ruby>ダイオード）の仕組みと特徴
@@ -647,10 +759,10 @@
         </section>
 
         <!-- ===== Slide 7: 【極性】＋と－の向きを見分けよう ===== -->
-        <section id="slide-6" class="slide-container hidden">
+        <section id="slide-7" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-6">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 07 / 12</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 08 / 13</span>
                     <span class="bg-rose-50 text-rose-700 border border-rose-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">ミス防止・超重要</span>
                 </div>
                 <h2 class="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-2">
@@ -720,10 +832,10 @@
         </section>
 
         <!-- ===== Slide 8: 【体験シミュレーター】LED点灯＆保護抵抗ラボ ===== -->
-        <section id="slide-7" class="slide-container hidden">
+        <section id="slide-8" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-4">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 08 / 12</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 09 / 13</span>
                     <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">体験シミュレーター</span>
                 </div>
 
@@ -816,10 +928,10 @@
         </section>
 
         <!-- ===== Slide 9: 【機械部品・工具】ねじとドライバーの仕組み ===== -->
-        <section id="slide-8" class="slide-container hidden">
+        <section id="slide-9" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-6">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 09 / 12</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 10 / 13</span>
                     <span class="bg-slate-100 text-slate-700 border border-slate-300 text-xs md:text-sm px-3 py-1 rounded-full font-bold">機械部品・工具</span>
                 </div>
                 <h2 class="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-2">
@@ -899,10 +1011,10 @@
         </section>
 
         <!-- ===== Slide 10: 【製作準備】実物基板（表・裏図解付き）への部品差し込み ===== -->
-        <section id="slide-9" class="slide-container hidden">
+        <section id="slide-10" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-4">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 10 / 12</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 11 / 13</span>
                     <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">実習手順・実物基板図解</span>
                 </div>
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
@@ -1014,10 +1126,10 @@
         </section>
 
         <!-- ===== Slide 11: 【理解度チェック】4択クイズ ===== -->
-        <section id="slide-10" class="slide-container hidden">
+        <section id="slide-11" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-6">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 11 / 12</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 12 / 13</span>
                     <span class="bg-amber-50 text-amber-800 border border-amber-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">確認クイズ</span>
                 </div>
                 <h2 class="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-2">
@@ -1071,10 +1183,10 @@
         </section>
 
         <!-- ===== Slide 12: 【まとめ＆発展導線】今日の要点と基板チェック ===== -->
-        <section id="slide-11" class="slide-container hidden">
+        <section id="slide-12" class="slide-container hidden">
             <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-md space-y-6">
                 <div class="border-b border-slate-200 pb-3 flex items-center justify-between">
-                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 12 / 12</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-sm md:text-base">SLIDE 13 / 13</span>
                     <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs md:text-sm px-3 py-1 rounded-full font-bold">まとめ・次回実習への導線</span>
                 </div>
                 <h2 class="text-2xl md:text-3xl font-black text-slate-900 flex items-center gap-2">
@@ -1159,7 +1271,7 @@
             <div class="flex-1 max-w-md mx-2">
                 <div class="flex justify-between text-xs md:text-sm text-slate-600 font-bold mb-1">
                     <span>学習の進み具合</span>
-                    <span id="slide-num-indicator">1 / 12</span>
+                    <span id="slide-num-indicator">1 / 13</span>
                 </div>
                 <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
                     <div id="progress-bar" class="bg-blue-600 h-2.5 rounded-full transition-all duration-300" style="width: 8.3%;"></div>
@@ -1174,9 +1286,9 @@
 
     <!-- ==================== JavaScript メインロジック ==================== -->
     <script>
-        // ---------- 1. スライド切り替えロジック (全12スライド) ----------
+        // ---------- 1. スライド切り替えロジック (全13スライド) ----------
         let currentSlide = 0;
-        const totalSlides = 12;
+        const totalSlides = 13;
 
         function goToSlide(index) {
             if (index >= 0 && index < totalSlides) {
@@ -1209,10 +1321,10 @@
             document.getElementById('prev-btn').disabled = (currentSlide === 0);
             document.getElementById('next-btn').disabled = (currentSlide === totalSlides - 1);
 
-            if (currentSlide === 5 && !ledPowerChartInstance) {
+            if (currentSlide === 6 && !ledPowerChartInstance) {
                 initLedPowerChart();
             }
-            if (currentSlide === 7 && !currentLiveChartInstance) {
+            if (currentSlide === 8 && !currentLiveChartInstance) {
                 initCurrentLiveChart();
                 updateResistorLab();
             }
@@ -1254,7 +1366,62 @@
         });
 
 
-        // ---------- 2. Slide 3: カラーコード変換シミュレーター ----------
+
+        // ---------- 1.5. Slide 3: 抵抗器のあり／なし比較シミュレーター ----------
+        function setResistorPresence(hasResistor) {
+            const btnWith = document.getElementById('btn-res-with');
+            const btnWithout = document.getElementById('btn-res-without');
+            const banner = document.getElementById('res-intro-banner');
+            const flow = document.getElementById('res-intro-flow');
+            const partOn = document.getElementById('res-intro-part-on');
+            const partOff = document.getElementById('res-intro-part-off');
+            const halo = document.getElementById('res-intro-halo');
+            const bulb = document.getElementById('res-intro-bulb');
+            const broken = document.getElementById('res-intro-broken');
+            const ledLbl = document.getElementById('res-intro-led-lbl');
+            const meterBox = document.getElementById('res-intro-meter-box');
+            const meterText = document.getElementById('res-intro-meter-text');
+
+            if (hasResistor) {
+                btnWith.className = 'px-4 py-2 rounded-xl font-black text-xs md:text-sm bg-emerald-500 text-slate-950 border-2 border-white shadow transition';
+                btnWithout.className = 'px-4 py-2 rounded-xl font-black text-xs md:text-sm bg-slate-700 hover:bg-rose-600 text-white border-2 border-transparent transition';
+                banner.innerText = '✅ 抵抗器が電流のブレーキ役になり、LEDがちょうどよい明るさで安全に光っています！';
+                banner.className = 'bg-emerald-500/20 border border-emerald-400 text-emerald-200 text-xs md:text-sm font-bold px-3.5 py-2 rounded-xl text-center';
+                flow.setAttribute('stroke', '#38bdf8');
+                flow.setAttribute('stroke-width', '5');
+                flow.style.animationDuration = '0.8s';
+                partOn.classList.remove('hidden');
+                partOff.classList.add('hidden');
+                halo.setAttribute('opacity', '0.8');
+                bulb.setAttribute('fill', '#facc15');
+                broken.classList.add('hidden');
+                ledLbl.textContent = 'LED（正常点灯）';
+                ledLbl.setAttribute('fill', '#fde047');
+                meterBox.setAttribute('stroke', '#38bdf8');
+                meterText.textContent = '流れる電流：約 2 mA（安全・適正）';
+                meterText.setAttribute('fill', '#38bdf8');
+            } else {
+                btnWith.className = 'px-4 py-2 rounded-xl font-black text-xs md:text-sm bg-slate-700 hover:bg-emerald-600 text-white border-2 border-transparent transition';
+                btnWithout.className = 'px-4 py-2 rounded-xl font-black text-xs md:text-sm bg-rose-600 text-white border-2 border-white shadow transition';
+                banner.innerText = '💥 抵抗器がないため許容電流(20mA)を大幅に超える大電流が流れ、LEDが焼き切れて壊れました！';
+                banner.className = 'bg-rose-500/30 border border-rose-400 text-rose-200 text-xs md:text-sm font-bold px-3.5 py-2 rounded-xl text-center';
+                flow.setAttribute('stroke', '#ef4444');
+                flow.setAttribute('stroke-width', '8');
+                flow.style.animationDuration = '0.25s';
+                partOn.classList.add('hidden');
+                partOff.classList.remove('hidden');
+                halo.setAttribute('opacity', '0');
+                bulb.setAttribute('fill', '#1e293b');
+                broken.classList.remove('hidden');
+                ledLbl.textContent = 'LED（焼き切れ故障！）';
+                ledLbl.setAttribute('fill', '#f87171');
+                meterBox.setAttribute('stroke', '#ef4444');
+                meterText.textContent = '流れる電流：100 mA以上（危険・破損！）';
+                meterText.setAttribute('fill', '#f87171');
+            }
+        }
+
+        // ---------- 2. Slide 4: カラーコード変換シミュレーター ----------
         const CC_COLORS = [
             { name: '黒', hex: '#171717', text: '#ffffff' },
             { name: '茶', hex: '#78350f', text: '#ffffff' },
@@ -1357,7 +1524,7 @@
         }
 
 
-        // ---------- 3. Slide 6: LED消費電力比較グラフ (Chart.js) ----------
+        // ---------- 3. Slide 7: LED消費電力比較グラフ (Chart.js) ----------
         let ledPowerChartInstance = null;
         function initLedPowerChart() {
             const ctxLed = document.getElementById('led-power-chart');
@@ -1393,7 +1560,7 @@
         }
 
 
-        // ---------- 4. Slide 8: LED点灯 ＆ 保護抵抗体験ラボ ----------
+        // ---------- 4. Slide 9: LED点灯 ＆ 保護抵抗体験ラボ ----------
         let isLedForward = true;
         let currentLiveChartInstance = null;
 
@@ -1520,7 +1687,7 @@
         });
 
 
-        // ---------- 5. Slide 10: 基板の表・裏切り替え ----------
+        // ---------- 5. Slide 11: 基板の表・裏切り替え ----------
         function switchBoardView(side) {
             const frontDiv = document.getElementById('board-view-front');
             const backDiv = document.getElementById('board-view-back');
@@ -1541,7 +1708,7 @@
         }
 
 
-        // ---------- 6. Slide 11: 理解度チェック4択クイズ（カラーコード問題なし） ----------
+        // ---------- 6. Slide 12: 理解度チェック4択クイズ（カラーコード問題なし） ----------
         const QUIZ_DATA = [
             {
                 question: "【問1】 電流を一方向にだけ流し、逆の向きには流さない電子部品（LEDもこの仲間）はどれでしょう？",
@@ -1560,7 +1727,7 @@
                 ],
                 answer: 1,
                 explanation: "P型（プラスの電気）とN型（マイナスの電気）がPN接合面でぶつかるエネルギーによって光を出します！",
-                hint: "スライド6で＋と－が中央の接合面に向かってぶつかっていた図を思い出そう！"
+                hint: "スライド7で＋と－が中央の接合面に向かってぶつかっていた図を思い出そう！"
             },
             {
                 question: "【問3】 電解コンデンサやLEDの「＋（プラス）」側を見分ける正しい方法はどれでしょう？",
@@ -1698,7 +1865,7 @@
         }
 
 
-        // ---------- 7. Slide 12: セルフチェックリスト ----------
+        // ---------- 7. Slide 13: セルフチェックリスト ----------
         function toggleCheckItem(btn) {
             const icon = btn.querySelector('.check-icon');
             const isChecked = btn.classList.contains('border-emerald-500');
